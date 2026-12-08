@@ -27,7 +27,7 @@ I am a passionate Frontend Developer interested in building responsive, user-fri
 
 ### . Mind Watch
 - College project.
-- Add your actual project description and technologies here.
+
 
 ---
 
