@@ -23,13 +23,9 @@ I am a passionate Frontend Developer interested in building responsive, user-fri
 
 ## 🚀 Featured Projects
 
-### 1. Student Management System
-- Developed a student management dashboard.
-- Implemented student registration and course management.
-- Built reusable React components.
-- Added dynamic data rendering.
 
-### 2. Mind Watch
+
+### . Mind Watch
 - College project.
 - Add your actual project description and technologies here.
 
